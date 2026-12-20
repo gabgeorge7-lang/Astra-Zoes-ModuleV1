@@ -2,6 +2,14 @@
 
 Satu scene 3D interaktif untuk **Astra Zoes**: **Tentang Astra Zoes**. Hanya Scene 2 yang dirender — tanpa scene lain, tombol mulai, modal kontak, audio, atau dot navigasi.
 
+## Live
+
+https://gabgeorge7-lang.github.io/Astra-Zoes-ModuleV1/
+
+Deploy statis: sumber di `main`, build di branch `gh-pages` dengan basePath `/Astra-Zoes-ModuleV1`. Berkas workflow `.github/workflows/deploy-pages.yml` tersedia di lokal tetapi belum di-push karena token GitHub belum punya scope `workflow`; deploy aktif memakai branch `gh-pages`.
+
+> Catatan: sumber root saat ini memuat Scene 1 (`app/scene1`, `components/scene1`); deskripsi Scene 2 di bawah masih dari versi sebelumnya.
+
 ## Status
 
 - **Selesai:** nebula 3D, kamera melayang pelan, judul, dan 8 baris teks yang muncul satu per satu saat scroll. Responsif, `prefers-reduced-motion`, satu `Canvas`, dan tanpa scene lain.
