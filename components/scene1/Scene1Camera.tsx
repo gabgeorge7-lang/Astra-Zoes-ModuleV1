@@ -31,10 +31,10 @@ export default function Scene1Camera({
     const progress = Math.min(1, elapsed / 3.4);
     const eased = easeInOutCubic(progress);
 
-    camera.position.set(0, 1.6 - 0.9 * eased, 11 - 8.4 * eased);
-    camera.fov = 42 + 14 * eased;
+    camera.position.set(0, 1.7 - 0.8 * eased, 12 - 6.8 * eased);
+    camera.fov = 42 + 12 * eased;
     camera.updateProjectionMatrix();
-    camera.lookAt(0, 0.7 - 0.5 * eased, 0);
+    camera.lookAt(0, 0.75 - 0.5 * eased, 0);
   });
 
   return null;

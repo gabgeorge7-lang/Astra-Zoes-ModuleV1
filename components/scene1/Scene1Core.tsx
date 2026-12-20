@@ -45,7 +45,7 @@ export default function Scene1Core({
     const scale = (0.06 + 0.94 * grow) * pulse;
 
     if (group.current) group.current.scale.setScalar(scale);
-    if (halo.current) halo.current.scale.setScalar(5 + 11 * grow);
+    if (halo.current) halo.current.scale.setScalar(2 + 5 * grow);
     if (light.current) light.current.intensity = 8 + 90 * grow;
     if (ringA.current) ringA.current.rotation.z += delta * 0.12;
     if (ringB.current) ringB.current.rotation.z -= delta * 0.08;
