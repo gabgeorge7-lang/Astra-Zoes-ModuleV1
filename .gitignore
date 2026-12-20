@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.next.bak*/
+.next.partial*/
+out/
+tmp/
+preview-*.png
+reference-pin.jpg
+.DS_Store
+Thumbs.db*.tsbuildinfo
+.env*.local
+*.log
+
+# local-only tooling
+.tmp/
+app/.hermes-tmp*
+tsconfig.tsbuildinfo
+serve-versions.cmd
+open-scene-3.cmd
+
+# local-only workflow until GitHub token can push it
+.github/workflows/deploy-pages.yml
