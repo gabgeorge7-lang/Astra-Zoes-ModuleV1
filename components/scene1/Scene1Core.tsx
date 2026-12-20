@@ -28,6 +28,7 @@ export default function Scene1Core({
         map: makeHaloTexture(),
         color: "#ffd27a",
         transparent: true,
+        opacity: 0.62,
         blending: THREE.AdditiveBlending,
         depthWrite: false,
         toneMapped: false,

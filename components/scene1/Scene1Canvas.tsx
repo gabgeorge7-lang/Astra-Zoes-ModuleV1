@@ -46,8 +46,8 @@ export default function Scene1Canvas({ startTime, reduced }: Scene1CanvasProps) 
       <Scene1ShootingStar startTime={startTime} reduced={reduced} />
       <EffectComposer>
         <Bloom
-          luminanceThreshold={0.72}
-          luminanceSmoothing={0.25}
+          luminanceThreshold={0.86}
+          luminanceSmoothing={0.2}
           height={mobile ? 240 : 420}
         />
       </EffectComposer>
