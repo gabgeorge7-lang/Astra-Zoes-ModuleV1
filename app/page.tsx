@@ -1,6 +1,5 @@
-import "@/scene2-copy/app/globals.css";
-import Scene2Page from "@/scene2-copy/app/page";
+import Scene1View from "@/components/scene1/Scene1View";
 
 export default function HomePage() {
-  return <Scene2Page />;
+  return <Scene1View />;
 }
