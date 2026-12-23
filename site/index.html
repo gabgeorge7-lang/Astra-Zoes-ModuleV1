@@ -16,7 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/site.css?v=5" />
-    <link rel="stylesheet" href="assets/scene3.css?v=6" />
+    <link rel="stylesheet" href="assets/scene3.css?v=7" />
   </head>
   <body>
     <a class="skip" href="#scene2">Lewati ke konten</a>
@@ -100,13 +100,16 @@
               cara kerja bagian tersebut dalam perspektif pemulihan dan pencerahan.
             </p>
             <a
-              class="cta-button"
-              href="scene-3.html"
-              target="_blank"
-              rel="noopener"
-            >
-              Buka Neural Atlas 3D <span aria-hidden="true">↗</span>
-            </a>
+                          class="cta-button"
+                          href="scene-3.html"
+                          target="_blank"
+                          rel="noopener"
+                        >
+                          Buka Neural Atlas 3D <span aria-hidden="true">↗</span>
+                        </a>
+                        <button class="cta-button cta-button--ghost" type="button" data-3d-open aria-haspopup="dialog">
+                                                  Aktifkan efek 3D <span aria-hidden="true">◍</span>
+                                                </button>
           </div>
 
           <div class="scene3-visual">
@@ -144,9 +147,47 @@
           </div>
         </div>
       </section>
-    </main>
 
-    <footer class="site-footer">
+            <div
+              class="three-modal"
+              id="threeModal"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="threeModalTitle"
+              hidden
+            >
+              <div class="three-modal__bar">
+                <div>
+                  <p class="three-modal__eyebrow">Neural Atlas / 3D</p>
+                  <h2 class="three-modal__title" id="threeModalTitle">
+                    Efek 3D Neural Atlas
+                  </h2>
+                </div>
+                <button
+                  class="three-modal__close"
+                  type="button"
+                  data-3d-close
+                  aria-label="Tutup tampilan 3D"
+                >
+                  Tutup <span aria-hidden="true">×</span>
+                </button>
+              </div>
+              <iframe
+                class="three-modal__frame"
+                id="threeFrame"
+                src="scene-3.html"
+                title="Neural Atlas 3D"
+                loading="lazy"
+                allow="fullscreen"
+                tabindex="0"
+              ></iframe>
+              <p class="three-modal__hint">
+                Geser atau scroll untuk menjelajahi titik 3D.
+              </p>
+            </div>
+          </main>
+
+          <footer class="site-footer">
       <div>Astra Zoes — Bintang Kehidupan</div>
       <div>
         <a href="scene-3.html">Neural Atlas 3D</a>
@@ -157,6 +198,6 @@
       </div>
     </footer>
 
-    <script src="assets/site.js?v=5" defer></script>
+    <script src="assets/site.js?v=7" defer></script>
   </body>
 </html>

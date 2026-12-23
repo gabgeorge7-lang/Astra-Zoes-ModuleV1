@@ -80,3 +80,45 @@
   reduceMotion.addEventListener?.("change", requestUpdate);
   requestUpdate();
 })();
+
+(() => {
+  const modal = document.getElementById("threeModal");
+  const frame = document.getElementById("threeFrame");
+  if (!modal || !frame) return;
+
+  const openers = Array.from(document.querySelectorAll("[data-3d-open]"));
+  const closers = Array.from(document.querySelectorAll("[data-3d-close]"));
+  let lastFocus = null;
+  let scrolled = false;
+
+  const openModal = () => {
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("three-modal-open");
+    requestAnimationFrame(() => {
+      try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
+      const close = modal.querySelector("[data-3d-close]");
+      if (close) close.focus();
+    });
+  };
+
+  const closeModal = () => {
+    modal.hidden = true;
+    document.body.classList.remove("three-modal-open");
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  };
+
+  openers.forEach((el) => el.addEventListener("click", openModal));
+  closers.forEach((el) => el.addEventListener("click", closeModal));
+  modal.addEventListener("click", (event) => {
+    if (event.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !modal.hidden) closeModal();
+  });
+  frame.addEventListener("load", () => {
+    if (scrolled) return;
+    scrolled = true;
+    try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
+  });
+})();
