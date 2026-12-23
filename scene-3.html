@@ -377,20 +377,6 @@
   body.no-webgl .layer--three{display:none}
   body.no-webgl .info{opacity:0 !important}
 
-  /* ---------- module descriptions (mobile overview) ---------- */
-  .module-descriptions{
-    position:fixed;top:calc(76px + env(safe-area-inset-top,0px));left:var(--pad);right:var(--pad);
-    z-index:36;display:none;pointer-events:none;
-  }
-  .module-desc{
-    display:grid;grid-template-columns:26px 1fr;gap:8px;padding:10px 12px;
-    border:1px solid var(--line);background:rgba(3,10,22,.74);
-    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  }
-  .module-desc__index{font-family:var(--mono);font-size:8px;color:var(--cyan);padding-top:2px}
-  .module-desc__body b{display:block;font-size:11px;font-weight:500;color:var(--ink);letter-spacing:.02em}
-  .module-desc__body p{margin:4px 0 0;font-size:9.5px;line-height:1.55;color:var(--muted)}
-
   /* ---------- responsive ---------- */
   @media (max-width:900px){
     body{height:340vh}
@@ -453,10 +439,6 @@
     .info-card__list{gap:6px;margin-bottom:12px}
     .info-card__list li{font-size:11px;line-height:1.5}
     .info-card__note{font-size:7px;line-height:1.6}
-  }
-
-  @media (max-width:720px){
-    .module-descriptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:calc(100svh - 230px);overflow-y:auto;overscroll-behavior:contain}
   }
 
   @media (prefers-reduced-motion:reduce){
@@ -524,37 +506,6 @@
     <b>2026</b>
   </div>
 </header>
-
-<div class="module-descriptions" id="moduleDescriptions" aria-label="Deskripsi empat modul terbang">
-  <article class="module-desc">
-    <span class="module-desc__index">01</span>
-    <div class="module-desc__body">
-      <b>vmPFC</b>
-      <p>Pengendalian impuls dan regulasi emosi.</p>
-    </div>
-  </article>
-  <article class="module-desc">
-    <span class="module-desc__index">02</span>
-    <div class="module-desc__body">
-      <b>Amigdala kanan</b>
-      <p>Alarm ancaman dan respons defensif.</p>
-    </div>
-  </article>
-  <article class="module-desc">
-    <span class="module-desc__index">03</span>
-    <div class="module-desc__body">
-      <b>Kortek visual</b>
-      <p>Bentuk, warna, dan isyarat visual bermuatan emosi.</p>
-    </div>
-  </article>
-  <article class="module-desc">
-    <span class="module-desc__index">04</span>
-    <div class="module-desc__body">
-      <b>Amigdala kiri</b>
-      <p>Emosi dan memori; nilai emosional pada pengalaman.</p>
-    </div>
-  </article>
-</div>
 
 <section class="copy copy--intro" id="copyIntro" aria-labelledby="intro-title">
   <div class="copy__inner">
