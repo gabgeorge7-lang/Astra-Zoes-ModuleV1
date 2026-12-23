@@ -1,6 +1,6 @@
-:HL["/Astra-Zoes-ModuleV1/_next/static/css/18eda9dfc15d0a9a.css","style"]
-:HL["/Astra-Zoes-ModuleV1/_next/static/css/7c994176b7ce16ea.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap","style"]
+:HL["/_next/static/css/bac27ec72e0148e8.css","style"]
+:HL["/_next/static/css/770fb9689057499b.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"scene1","h":96,"c":"$Q2"}]]
-0:{"b":"vZDs9ieYHkOXQ6dIK_yYq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5AyG1goVEXLXxrVSqaZ-E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
