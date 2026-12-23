@@ -91,12 +91,23 @@
   let lastFocus = null;
   let scrolled = false;
 
+  const apply3d = () => {
+    try {
+      const doc = frame.contentDocument;
+      const layer = doc && doc.getElementById("threeLayer");
+      const original = doc && doc.getElementById("originalLayer");
+      if (layer) layer.style.opacity = "1";
+      if (original) original.style.opacity = "0";
+    } catch (e) {}
+  };
+
   const openModal = () => {
     lastFocus = document.activeElement;
     modal.hidden = false;
     document.body.classList.add("three-modal-open");
     requestAnimationFrame(() => {
       try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
+      setTimeout(apply3d, 300);
       const close = modal.querySelector("[data-3d-close]");
       if (close) close.focus();
     });
