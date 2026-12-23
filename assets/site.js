@@ -120,5 +120,14 @@
     if (scrolled) return;
     scrolled = true;
     try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
+    setTimeout(() => {
+      try {
+        const doc = frame.contentDocument;
+        const layer = doc && doc.getElementById("threeLayer");
+        const original = doc && doc.getElementById("originalLayer");
+        if (layer) layer.style.opacity = "1";
+        if (original) original.style.opacity = "0";
+      } catch (e) {}
+    }, 900);
   });
 })();
