@@ -96,9 +96,17 @@
       const doc = frame.contentDocument;
       const layer = doc && doc.getElementById("threeLayer");
       const original = doc && doc.getElementById("originalLayer");
-      if (layer) layer.style.opacity = "1";
-      if (original) original.style.opacity = "0";
+      if (!layer || !original) return false;
+      layer.style.opacity = "1";
+      original.style.opacity = "0";
+      return true;
     } catch (e) {}
+    return false;
+  };
+
+  const retry3d = () => {
+    if (apply3d()) return;
+    setTimeout(retry3d, 250);
   };
 
   const openModal = () => {
@@ -107,7 +115,7 @@
     document.body.classList.add("three-modal-open");
     requestAnimationFrame(() => {
       try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
-      setTimeout(apply3d, 300);
+      setTimeout(retry3d, 300);
       const close = modal.querySelector("[data-3d-close]");
       if (close) close.focus();
     });
@@ -131,14 +139,6 @@
     if (scrolled) return;
     scrolled = true;
     try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
-    setTimeout(() => {
-      try {
-        const doc = frame.contentDocument;
-        const layer = doc && doc.getElementById("threeLayer");
-        const original = doc && doc.getElementById("originalLayer");
-        if (layer) layer.style.opacity = "1";
-        if (original) original.style.opacity = "0";
-      } catch (e) {}
-    }, 900);
+    setTimeout(retry3d, 900);
   });
 })();
