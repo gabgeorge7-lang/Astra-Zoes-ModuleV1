@@ -132,7 +132,12 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   };
 
-  openers.forEach((el) => el.addEventListener("click", openModal));
+  openers.forEach((el) => el.addEventListener("click", () => {
+    openModal();
+    apply3d();
+    setTimeout(retry3d, 120);
+    setTimeout(retry3d, 600);
+  }));
   closers.forEach((el) => el.addEventListener("click", closeModal));
   modal.addEventListener("click", (event) => {
     if (event.target === modal) closeModal();
