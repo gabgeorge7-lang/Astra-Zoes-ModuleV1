@@ -61,16 +61,23 @@
   }
 
   function update() {
-    applyScene2();
-    applyScene3();
-    ticking = false;
+    try {
+      applyScene2();
+    } catch (error) {
+      console.error("Scene 2 reveal failed", error);
+    }
+    try {
+      applyScene3();
+    } catch (error) {
+      console.error("Scene 3 reveal failed", error);
+    }
   }
 
   function requestUpdate() {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(update);
-    }
+    if (ticking) return;
+    ticking = true;
+    update();
+    ticking = false;
   }
 
   window.addEventListener("scroll", requestUpdate, { passive: true });
@@ -97,8 +104,8 @@
       const layer = doc && doc.getElementById("threeLayer");
       const original = doc && doc.getElementById("originalLayer");
       if (!layer || !original) return false;
-      layer.style.opacity = "1";
-      original.style.opacity = "0";
+      layer.style.setProperty("opacity", "1", "important");
+      original.style.setProperty("opacity", "0", "important");
       return true;
     } catch (e) {}
     return false;

@@ -76,7 +76,6 @@ body {
 .scene3-transition {
   position: relative;
   height: 320svh;
-  overflow: hidden;
   background:
     radial-gradient(ellipse at 70% 30%, rgba(255, 210, 122, 0.1), transparent 46%),
     radial-gradient(ellipse at 10% 90%, rgba(113, 156, 255, 0.12), transparent 48%),
@@ -223,6 +222,72 @@ body {
 }
 
 .scene3-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: #0b0b12;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.5);
+}
+
+#scene3-transition,
+#neural-atlas {
+  scroll-margin-top: 88px;
+}
+
+.neural-atlas-end {
+  position: relative;
+  z-index: 2;
+  padding: clamp(64px, 10vh, 120px) clamp(20px, 5vw, 72px);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(255, 210, 122, 0.1), transparent 42%),
+    radial-gradient(ellipse at 10% 100%, rgba(113, 156, 255, 0.12), transparent 46%),
+    #04040b;
+}
+
+.neural-atlas-end__inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(24px, 5vw, 80px);
+  align-items: center;
+}
+
+.neural-atlas-end__title {
+  margin: 14px 0 18px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.6rem, 5.5vw, 5.6rem);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.neural-atlas-end__title em {
+  color: var(--atlas-gold);
+  font-weight: 400;
+}
+
+.neural-atlas-end__lede {
+  max-width: 58ch;
+  margin: 0;
+  color: var(--atlas-muted);
+  font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+  line-height: 1.72;
+}
+
+.neural-atlas-end__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.neural-atlas-end__poster {
   width: 100%;
   height: auto;
   display: block;
@@ -397,6 +462,18 @@ body.three-modal-open {
     justify-content: center;
   }
 
+  .neural-atlas-end__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .neural-atlas-end__poster {
+    max-width: 640px;
+  }
+
+  .neural-atlas-end__actions .cta-button {
+    width: auto;
+  }
+
   .site-header__meta {
     display: none;
   }
@@ -409,8 +486,41 @@ body.three-modal-open {
 
   .scene3-sticky {
     min-height: 100svh;
-    padding: 64px 18px 24px;
-    gap: 18px;
+    padding: 48px 16px 12px;
+    gap: 12px;
+  }
+
+  .scene3-title {
+    font-size: clamp(1.9rem, 10vw, 3rem);
+  }
+
+  .scene3-lede {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .scene3-copy .cta-button {
+    width: auto;
+  }
+
+  .scene3-copy .cta-button--ghost {
+    margin-left: 8px;
+  }
+
+  .module-cards {
+    gap: 8px;
+  }
+
+  .module-card {
+    padding: 10px 12px 10px 38px;
+  }
+
+  .module-card h3 {
+    font-size: 0.84rem;
+  }
+
+  .module-card p {
+    font-size: 0.72rem;
   }
 
   .site-header {
@@ -430,7 +540,7 @@ body.three-modal-open {
   }
 
   .module-cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .module-card {
@@ -438,12 +548,55 @@ body.three-modal-open {
   }
 
   .scene3-poster {
-    border-radius: 14px;
+    display: none;
+  }
+
+  .neural-atlas-end__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .neural-atlas-end__actions .cta-button {
+    width: 100%;
+  }
+
+  .neural-atlas-end__actions .cta-button--ghost {
+    margin-left: 0;
   }
 
   .site-footer {
     padding: 22px 18px;
   }
+}
+
+@media (min-width: 641px) and (max-height: 700px) {
+  .scene3-sticky {
+    padding-top: 70px;
+    padding-bottom: 24px;
+  }
+
+  .scene3-poster {
+    display: none;
+  }
+}
+
+@media (min-width: 901px) and (max-height: 850px) {
+  .scene3-sticky {
+    padding-top: 72px;
+    padding-bottom: 24px;
+  }
+
+  .scene3-poster {
+    display: none;
+  }
+}
+
+#scene3-transition:target .scene3-copy,
+#scene3-transition:target .scene3-visual,
+#scene3-transition:target .module-card {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

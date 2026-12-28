@@ -16,7 +16,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/site.css?v=5" />
-    <link rel="stylesheet" href="assets/scene3.css?v=7" />
+    <link rel="stylesheet" href="assets/scene3.css?v=8" />
   </head>
   <body>
     <a class="skip" href="#scene2">Lewati ke konten</a>
@@ -78,9 +78,9 @@
             >
               Hubungi Kami <span aria-hidden="true">↗</span>
             </a>
-            <a class="scene-2__next scene-2__next--ghost" href="scene-3.html" target="_blank" rel="noopener">
-              Buka Neural Atlas 3D <span aria-hidden="true">↗</span>
-            </a>
+            <a class="scene-2__next scene-2__next--ghost" href="#neural-atlas">
+                          Lihat Neural Atlas <span aria-hidden="true">↓</span>
+                        </a>
           </div>
         </div>
       </section>
@@ -99,17 +99,12 @@
               amigdala kanan, korteks visual, dan amigdala kiri. Setiap modul menjelaskan
               cara kerja bagian tersebut dalam perspektif pemulihan dan pencerahan.
             </p>
-            <a
-                          class="cta-button"
-                          href="scene-3.html"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          Buka Neural Atlas 3D <span aria-hidden="true">↗</span>
+            <a class="cta-button" href="#neural-atlas">
+                          Lihat Neural Atlas <span aria-hidden="true">↓</span>
                         </a>
                         <button class="cta-button cta-button--ghost" type="button" data-3d-open aria-haspopup="dialog">
-                                                  Aktifkan efek 3D <span aria-hidden="true">◍</span>
-                                                </button>
+                          Tampilkan 3D penuh <span aria-hidden="true">◍</span>
+                        </button>
           </div>
 
           <div class="scene3-visual">
@@ -148,8 +143,42 @@
         </div>
       </section>
 
-            <div
-              class="three-modal"
+            <section
+              id="neural-atlas"
+              class="neural-atlas-end"
+              aria-labelledby="neuralAtlasEndTitle"
+            >
+              <div class="neural-atlas-end__inner">
+                <div class="neural-atlas-end__copy">
+                  <p class="eyebrow">Scene 03 / Neural Atlas</p>
+                  <h2 class="neural-atlas-end__title" id="neuralAtlasEndTitle">
+                    Neural Atlas<br /><em>Dari Gambar ke 3D</em>
+                  </h2>
+                  <p class="neural-atlas-end__lede">
+                    Empat tampilan otak — vmPFC, amigdala kanan, korteks visual, dan
+                    amigdala kiri — adalah jalan dari gambar referensi menuju pemahaman 3D.
+                  </p>
+                  <div class="neural-atlas-end__actions">
+                    <a class="cta-button" href="#scene3-transition">Jelaskan dengan scroll</a>
+                    <button class="cta-button cta-button--ghost" type="button" data-3d-open aria-haspopup="dialog">
+                      Tampilkan 3D penuh <span aria-hidden="true">◍</span>
+                    </button>
+                  </div>
+                </div>
+                <img
+                  class="neural-atlas-end__poster"
+                  src="scene3/poster.webp"
+                  alt="Ilustrasi Neural Atlas Astra Zoes dengan empat tampilan bagian otak"
+                  width="1408"
+                  height="768"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </section>
+
+                  <div
+                    class="three-modal"
               id="threeModal"
               role="dialog"
               aria-modal="true"
@@ -190,7 +219,7 @@
           <footer class="site-footer">
       <div>Astra Zoes — Bintang Kehidupan</div>
       <div>
-        <a href="scene-3.html">Neural Atlas 3D</a>
+        <a href="#neural-atlas">Neural Atlas 3D</a>
         <span> · </span>
         <a href="https://wa.me/628113053305?text=Halo%20Astra%20Zoes%2C%20saya%20ingin%20berdiskusi%20tentang%20pendampingan.">
           Hubungi Kami
@@ -198,6 +227,6 @@
       </div>
     </footer>
 
-    <script src="assets/site.js?v=11" defer></script>
+    <script src="assets/site.js?v=13" defer></script>
   </body>
 </html>
