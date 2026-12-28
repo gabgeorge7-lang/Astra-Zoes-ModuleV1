@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+d:"static/chunks/8500-9c4c5e05eb282513.js"
+e:"static/chunks/app/az-scene-2-3/neural-atlas/page-e61387f797cc879e.js"
+f:I[8500,["8500","$d","3378","$e"],""]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[484,[],"$14"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+18:I[6869,[],"IconMark"]
+:HL["/Astra-Zoes-ModuleV1/_next/static/css/4cfba8299827557c.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap","style"]
+:HL["/Astra-Zoes-ModuleV1/_next/static/css/e523cecdf74da738.css","style"]
+2:["$","style",null,{"children":".line-reveal__inner{opacity:1;transform:none}"}]
+6:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"az-atlas","children":[["$","$Lf",null,{"href":"../","className":"az-atlas__back","children":"← Kembali ke AZ Scene 2-3"}],["$","iframe",null,{"className":"az-atlas__frame","src":"../scene-3.html","title":"Neural Atlas 3D"}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$6"}}]]
+9:[["children",{"s":"neural-atlas","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"az-scene-2-3","h":96,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Astra-Zoes-ModuleV1/_next/static/css/e523cecdf74da738.css","precedence":"next"}]],["$","div",null,{"className":"az-shell __variable_0df62e __variable_ca5392","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}],"p":"$@8","v":null,"s":"$6"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Astra-Zoes-ModuleV1/_next/static/css/4cfba8299827557c.css","precedence":"next"}]],["$","html",null,{"lang":"id","children":[["$","head",null,{"children":[["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap","rel":"stylesheet"}],["$","noscript",null,{"children":"$2"}]]}],["$","body",null,{"className":"bg-ink text-mist antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#030308"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Neural Atlas 3D | AZ Scene 2-3"}],["$","meta","1",{"name":"description","content":"Neural Atlas 3D dari Astra Zoes: eksplorasi tiga dimensi tentang otak, potensi, dan cahaya."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","meta","3",{"property":"og:title","content":"AZ Scene 2-3 Second Module"}],["$","meta","4",{"property":"og:description","content":"Tentang Astra Zoes, tiga langkah cahaya, Genius BluePrint, afirmasi, dan Neural Atlas 3D."}],["$","meta","5",{"property":"og:site_name","content":"Astra Zoes"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"AZ Scene 2-3 Second Module"}],["$","meta","9",{"name":"twitter:description","content":"Tentang Astra Zoes, tiga langkah cahaya, Genius BluePrint, afirmasi, dan Neural Atlas 3D."}],["$","link","10",{"rel":"icon","href":"/Astra-Zoes-ModuleV1/icon.svg?85dc38095b322610","type":"image/svg+xml","sizes":"any"}],["$","$L18","11",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$6"}},"u":"$@1a","b":"nA2wnG5vWb1WQRTinCNwr"}
+12:null
+6:300
+1a:true
+6:C
+a:"$undefined"
+8:"$undefined"
+5:"$undefined"
+19:"$undefined"
+13:"$undefined"

@@ -1,0 +1,7 @@
+:HL["/Astra-Zoes-ModuleV1/_next/static/css/4cfba8299827557c.css","style"]
+:HL["/Astra-Zoes-ModuleV1/_next/static/css/e523cecdf74da738.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"neural-atlas","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"az-scene-2-3","h":96,"c":"$Q2"}]]
+0:{"b":"nA2wnG5vWb1WQRTinCNwr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
