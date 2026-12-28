@@ -117,16 +117,14 @@
   };
 
   const openModal = () => {
-    lastFocus = document.activeElement;
-    modal.hidden = false;
-    document.body.classList.add("three-modal-open");
-    requestAnimationFrame(() => {
+      lastFocus = document.activeElement;
+      modal.hidden = false;
+      document.body.classList.add("three-modal-open");
       try { frame.contentWindow.scrollTo(0, 420); } catch (e) {}
-      setTimeout(retry3d, 300);
+      setTimeout(retry3d, 120);
       const close = modal.querySelector("[data-3d-close]");
       if (close) close.focus();
-    });
-  };
+    };
 
   const closeModal = () => {
     modal.hidden = true;
