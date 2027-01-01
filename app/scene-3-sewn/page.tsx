@@ -257,11 +257,11 @@ export default function Scene3SewnPage() {
 
             <div id="scene-3-mount" aria-live="polite">
         {mountStatus === "loading" ? (
-          <div className="sewn-loading">Memuat Neural Atlas…</div>
+          <div className="sewn-loading">Memuat Genius Blueprint…</div>
         ) : null}
         {mountStatus === "error" ? (
           <div className="sewn-error">
-            Gagal memuat Neural Atlas. Coba muat ulang.
+            Gagal memuat Genius Blueprint. Coba muat ulang.
           </div>
         ) : null}
       </div>
