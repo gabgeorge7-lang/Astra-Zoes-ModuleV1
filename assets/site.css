@@ -1370,6 +1370,11 @@ html[data-sewn-phase="atlas"] #scene-3-mount {
     margin-top: 40px;
   }
 
+  .poster-reveal__frame,
+  .poster-reveal__img {
+    clip-path: inset(100% 0 0 0);
+  }
+
   .poster-reveal__frame {
     border-radius: 4px;
     aspect-ratio: 2160 / 4920;

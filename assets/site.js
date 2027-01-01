@@ -9,6 +9,7 @@
   const scene3Copy = document.querySelector(".scene3-copy");
   const scene3Visual = document.querySelector(".scene3-visual");
   const cards = Array.from(document.querySelectorAll(".module-card"));
+  const narrow = window.matchMedia("(max-width: 720px)");
 
   const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, value));
   const ease = (value) => value * value * (3 - 2 * value);
@@ -26,11 +27,16 @@
 
     posterFrame.style.opacity = String(0.45 + progress * 0.55);
     posterFrame.style.transform = `translate3d(0, ${(1 - progress) * 22}px, 0) scale(${1.025 - progress * 0.025})`;
-    posterFrame.style.clipPath = `inset(0 ${inset}% 0 0)`;
+    const vertical = narrow.matches;
+    posterFrame.style.clipPath = vertical
+      ? `inset(${inset}% 0 0 0)`
+      : `inset(0 ${inset}% 0 0)`;
 
     posterImage.style.opacity = String(Math.min(1, progress * 1.25));
     posterImage.style.transform = `scale(${1.08 - progress * 0.08}) translate3d(0, ${(1 - progress) * 18}px, 0)`;
-    posterImage.style.clipPath = `inset(0 ${inset}% 0 0)`;
+    posterImage.style.clipPath = vertical
+      ? `inset(${inset}% 0 0 0)`
+      : `inset(0 ${inset}% 0 0)`;
 
     posterVeil.style.opacity = String(0.2 + progress * 0.55);
     posterCaption.style.opacity = String(captionProgress);
