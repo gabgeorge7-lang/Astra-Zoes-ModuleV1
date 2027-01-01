@@ -1403,3 +1403,15 @@ html[data-sewn-phase="atlas"] #scene-3-mount {
     transform: none !important;
   }
 }
+
+.poster-reveal__frame,
+.poster-reveal__img,
+.poster-reveal__caption {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+}
+
+.poster-reveal__veil {
+  opacity: 0.75 !important;
+}
